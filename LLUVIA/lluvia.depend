@@ -1,0 +1,84 @@
+# depslib dependency file v1.0
+1780948033 source:c:\users\usuario\downloads\computacion grafica jc\lluvia\camera.cpp
+	"camera.h"
+	<cmath>
+	<algorithm>
+	<GL/glut.h>
+
+1780950134 c:\users\usuario\downloads\computacion grafica jc\lluvia\camera.h
+	"object3d.h"
+
+1780950080 c:\users\usuario\downloads\computacion grafica jc\lluvia\object3d.h
+	<string>
+
+1783117214 source:c:\users\usuario\downloads\computacion grafica jc\lluvia\controller3d.cpp
+	"controller3d.h"
+	<cstdlib>
+	<GL/glut.h>
+	<cmath>
+
+1783117214 c:\users\usuario\downloads\computacion grafica jc\lluvia\controller3d.h
+	<array>
+	"scene.h"
+	"camera.h"
+	"renderer3d.h"
+	"window.h"
+	"rain.h"
+
+1780950249 c:\users\usuario\downloads\computacion grafica jc\lluvia\scene.h
+	<vector>
+	<memory>
+	<string>
+	"object3d.h"
+	"camera.h"
+
+1783117214 c:\users\usuario\downloads\computacion grafica jc\lluvia\renderer3d.h
+	"scene.h"
+	"camera.h"
+	"rain.h"
+
+1783117214 c:\users\usuario\downloads\computacion grafica jc\lluvia\rain.h
+	<vector>
+	"object3d.h"
+
+1783117214 c:\users\usuario\downloads\computacion grafica jc\lluvia\window.h
+	<functional>
+	<string>
+
+1780948959 source:c:\users\usuario\downloads\computacion grafica jc\lluvia\main3d.cpp
+	"controller3d.h"
+	"scene.h"
+	"camera.h"
+
+1780947807 source:c:\users\usuario\downloads\computacion grafica jc\lluvia\object3d.cpp
+	"object3d.h"
+	<cmath>
+	<sstream>
+	<GL/glut.h>
+	<GL/glu.h>
+
+1783117214 source:c:\users\usuario\downloads\computacion grafica jc\lluvia\rain.cpp
+	"rain.h"
+	<cstdlib>
+	<cmath>
+	<GL/glut.h>
+
+1783117214 source:c:\users\usuario\downloads\computacion grafica jc\lluvia\renderer3d.cpp
+	"renderer3d.h"
+	<cmath>
+	<sstream>
+	<iomanip>
+	<string>
+	<GL/glut.h>
+	<GL/glu.h>
+
+1780947064 source:c:\users\usuario\downloads\computacion grafica jc\lluvia\scene.cpp
+	"scene.h"
+	<fstream>
+	<sstream>
+	<algorithm>
+
+1783117214 source:c:\users\usuario\downloads\computacion grafica jc\lluvia\window.cpp
+	"window.h"
+	<GL/glut.h>
+
